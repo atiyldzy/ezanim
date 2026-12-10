@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ezanim Büyük Akıllı Widget (4x4 - Etkileşimli Namaz İşaretleme) -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="14dp"
+    android:background="@drawable/widget_background">
+
+    <!-- Üst Satır -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/widget_header"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:text="🕌 Ezanim • İstanbul"
+            android:textColor="#FFFFFF"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:maxLines="1"
+            android:ellipsize="end" />
+
+        <TextView
+            android:id="@+id/widget_streak"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/widget_badge_bg"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:paddingTop="4dp"
+            android:paddingBottom="4dp"
+            android:text="🔥 0 Seri • 0/5 Kılındı"
+            android:textColor="#FFAB00"
+            android:textSize="10sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Ayet Kutusu -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/widget_quote_box_bg"
+        android:padding="12dp"
+        android:layout_marginTop="14dp"
+        android:layout_marginBottom="16dp"
+        android:gravity="center">
+
+        <TextView
+            android:id="@+id/widget_quote"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="“Kalpler ancak Allah’ı anmakla huzur bulur.” (Ra’d 28)"
+            android:textColor="#E6FFFFFF"
+            android:textSize="11sp"
+            android:textStyle="italic"
+            android:gravity="center" />
+    </LinearLayout>
+
+    <!-- Etkileşimli Namaz Butonları (5 Vakit) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:weightSum="5">
+
+        <LinearLayout
+            android:id="@+id/widget_btn_imsak"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center">
+            <TextView
+                android:id="@+id/widget_check_imsak"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:background="@drawable/widget_circle_todo"
+                android:gravity="center"
+                android:text="🕒"
+                android:textColor="#80FFFFFF"
+                android:textSize="14sp" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Sabah" android:textColor="#B3FFFFFF" android:textSize="10sp" android:layout_marginTop="4dp" />
+            <TextView android:id="@+id/widget_time_imsak" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="00:00" android:textColor="#80FFFFFF" android:textSize="9sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/widget_btn_ogle"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center">
+            <TextView
+                android:id="@+id/widget_check_ogle"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:background="@drawable/widget_circle_todo"
+                android:gravity="center"
+                android:text="🕒"
+                android:textColor="#80FFFFFF"
+                android:textSize="14sp" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Öğle" android:textColor="#B3FFFFFF" android:textSize="10sp" android:layout_marginTop="4dp" />
+            <TextView android:id="@+id/widget_time_ogle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="00:00" android:textColor="#80FFFFFF" android:textSize="9sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/widget_btn_ikindi"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center">
+            <TextView
+                android:id="@+id/widget_check_ikindi"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:background="@drawable/widget_circle_todo"
+                android:gravity="center"
+                android:text="🕒"
+                android:textColor="#80FFFFFF"
+                android:textSize="14sp" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="İkindi" android:textColor="#B3FFFFFF" android:textSize="10sp" android:layout_marginTop="4dp" />
+            <TextView android:id="@+id/widget_time_ikindi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="00:00" android:textColor="#80FFFFFF" android:textSize="9sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/widget_btn_aksam"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center">
+            <TextView
+                android:id="@+id/widget_check_aksam"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:background="@drawable/widget_circle_todo"
+                android:gravity="center"
+                android:text="🕒"
+                android:textColor="#80FFFFFF"
+                android:textSize="14sp" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Akşam" android:textColor="#B3FFFFFF" android:textSize="10sp" android:layout_marginTop="4dp" />
+            <TextView android:id="@+id/widget_time_aksam" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="00:00" android:textColor="#80FFFFFF" android:textSize="9sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/widget_btn_yatsi"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center">
+            <TextView
+                android:id="@+id/widget_check_yatsi"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:background="@drawable/widget_circle_todo"
+                android:gravity="center"
+                android:text="🕒"
+                android:textColor="#80FFFFFF"
+                android:textSize="14sp" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Yatsı" android:textColor="#B3FFFFFF" android:textSize="10sp" android:layout_marginTop="4dp" />
+            <TextView android:id="@+id/widget_time_yatsi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="00:00" android:textColor="#80FFFFFF" android:textSize="9sp" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingHorizontal="8dp"
+    android:paddingVertical="12dp"
+    android:background="@android:color/transparent">
+
+
+    <!-- Orta Satır -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="12dp"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/notif_target_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sabaha "
+            android:singleLine="true"
+            android:ellipsize="end"
+            style="@style/TextAppearance.Compat.Notification.Title"
+            android:textSize="11sp" />
+
+        <Chronometer
+            android:id="@+id/notif_chronometer_middle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:singleLine="true"
+            style="@style/TextAppearance.Compat.Notification.Title"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <!-- Alt Satır (Grid) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:orientation="horizontal"
+        android:weightSum="7">
+
+        <!-- İmsak -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+            <TextView
+                android:id="@+id/notif_label_imsak"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:singleLine="true"
+                android:ellipsize="end"
+                android:text="İmsak"
+                style="@style/TextAppearance.Compat.Notification.Title"
+                android:textSize="11sp" />
+            <TextView
+                android:id="@+id/notif_time_imsak"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:singleLine="true"
+                android:text="00:00"
+                style="@style/TextAppearance.Compat.Notification.Info"
+                android:textSize="10sp" />
+        </LinearLayout>
+
+        <!-- Sabah -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+            <TextView
+                android:id="@+id/notif_label_sabah"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:singleLine="true"
+                android:ellipsize="end"
+                android:text="Sabah"
+                style="@style/TextAppearance.Compat.Notification.Title"
+                android:textSize="11sp" />
+            <TextView
+                android:id="@+id/notif_time_sabah"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:singleLine="true"
+                android:text="00:00"
+                style="@style/TextAppearance.Compat.Notification.Info"
+                android:textSize="10sp" />
+        </LinearLayout>
+
+        <!-- Güneş -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+            <TextView
+                android:id="@+id/notif_label_gunes"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:singleLine="true"
+                android:ellipsize="end"
+                android:text="Güneş"
+                style="@style/TextAppearance.Compat.Notification.Title"
+                android:textSize="11sp" />
+            <TextView
+                android:id="@+id/notif_time_gunes"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:singleLine="true"
+                android:text="00:00"
+                style="@style/TextAppearance.Compat.Notification.Info"
+                android:textSize="10sp" />
+        </LinearLayout>
+
+        <!-- Öğle -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+            <TextView
+                android:id="@+id/notif_label_ogle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:singleLine="true"
+                android:ellipsize="end"
+                android:text="Öğle"
+                style="@style/TextAppearance.Compat.Notification.Title"
+                android:textSize="11sp" />
+            <TextView
+                android:id="@+id/notif_time_ogle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:singleLine="true"
+                android:text="00:00"
+                style="@style/TextAppearance.Compat.Notification.Info"
+                android:textSize="10sp" />
+        </LinearLayout>
+
+        <!-- İkindi -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+            <TextView
+                android:id="@+id/notif_label_ikindi"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:singleLine="true"
+                android:ellipsize="end"
+                android:text="İkindi"
+                style="@style/TextAppearance.Compat.Notification.Title"
+                android:textSize="11sp" />
+            <TextView
+                android:id="@+id/notif_time_ikindi"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:singleLine="true"
+                android:text="00:00"
+                style="@style/TextAppearance.Compat.Notification.Info"
+                android:textSize="10sp" />
+        </LinearLayout>
+
+        <!-- Akşam -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+            <TextView
+                android:id="@+id/notif_label_aksam"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:singleLine="true"
+                android:ellipsize="end"
+                android:text="Akşam"
+                style="@style/TextAppearance.Compat.Notification.Title"
+                android:textSize="11sp" />
+            <TextView
+                android:id="@+id/notif_time_aksam"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:singleLine="true"
+                android:text="00:00"
+                style="@style/TextAppearance.Compat.Notification.Info"
+                android:textSize="10sp" />
+        </LinearLayout>
+
+        <!-- Yatsı -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+            <TextView
+                android:id="@+id/notif_label_yatsi"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:singleLine="true"
+                android:ellipsize="end"
+                android:text="Yatsı"
+                style="@style/TextAppearance.Compat.Notification.Title"
+                android:textSize="11sp" />
+            <TextView
+                android:id="@+id/notif_time_yatsi"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:singleLine="true"
+                android:text="00:00"
+                style="@style/TextAppearance.Compat.Notification.Info"
+                android:textSize="10sp" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

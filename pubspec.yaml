@@ -1,0 +1,84 @@
+name: ezanim
+description: "A premium Flutter application for Athan times."
+publish_to: 'none'
+version: 1.0.4+102
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: any
+
+  # Çekirdek & Mantık Kütüphaneleri
+  adhan: any
+  geolocator: any
+  geocoding: any
+  hive: any
+  hive_flutter: any
+  provider: any
+  flutter_local_notifications: any
+  awesome_notifications: any
+  flutter_qiblah: any
+  home_widget: any
+  just_audio: any
+  audio_service: any
+  timezone: any
+
+  # Ultra Modern UI / UX & Tasarım Kütüphaneleri
+  glassmorphism: any
+  lottie: any
+  flutter_animate: any
+  smooth_page_indicator: any
+  curved_navigation_bar: any
+  google_fonts: any
+
+  http: any
+  hijri: ^3.0.1
+  url_launcher: ^6.3.2
+  intl: any
+  easy_localization: any
+  flutter_localizations:
+    sdk: flutter
+  supabase_flutter: any
+  google_mobile_ads: any
+  in_app_purchase: any
+  google_sign_in: ^6.2.1
+  scrollable_positioned_list: ^0.3.8
+  flutter_map: ^8.3.1
+  latlong2: ^0.10.1
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: any
+  build_runner: any
+  hive_generator: any
+  flutter_launcher_icons: any
+  flutter_native_splash: any
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/translations/
+    - assets/translations/tr.json
+    - assets/translations/en.json
+    - assets/audio/
+    - assets/lottie/
+    - assets/images/
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/app_logo_dark.png"
+  min_sdk_android: 21
+
+flutter_native_splash:
+  color: "#121212"
+  background_image: "assets/images/splash_bg.jpg"
+  image: "assets/images/app_logo_dark.png"
+  android_12:
+    color: "#121212"
+    image: "assets/images/app_logo_dark.png"
+    icon_background_color: "#121212"

@@ -1,0 +1,82 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Signing & environment secrets
+android/key.properties
+**/*.jks
+**/*.keystore
+.env
+.env.*
+
+# Extra build, IDE & ephemeral caches
+android/.kotlin/
+android/build/
+ios/Flutter/ephemeral/
+macos/Flutter/ephemeral/
+.vscode/
+
+# Local debug logs, screenshots, helper scripts & presentation files
+/crash.txt
+/crash2.txt
+/analyze.txt
+/missing.txt
+/screen_pixel7*.png
+/flutter_01.png
+/everyayah.html
+/audio_editions.json
+/mockup.html
+/capture_mockups.mjs
+/crop_medium.py
+/crop_widgets.py
+/scan.py
+/qwerty2_turkish.kcm
+/run_emulator.bat
+/launch_ezanim.ps1
+/ezanim_shortcut.ico
+/Ezanim_Donem_Projesi_Anlatim_Rehberi.html
+/Ezanim_Donem_Projesi_Anlatim_Rehberi.pdf
+/Ezanim_Proje_Sunumu.html
+/tasks.md
